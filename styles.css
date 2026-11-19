@@ -1,0 +1,78 @@
+
+/*Universal (for all screen types)*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav a:hover, .font:hover {
+    color: black;
+    background-color: burlywood;
+}
+
+
+
+/*mobile phone (needs hamburger menu)*/
+@media screen and (min-width:320px) and (max-width: 767px) {
+    main {
+    margin: 0 auto;
+}
+}
+
+
+
+
+
+/*tablet ipad (needs hamburger menu)*/
+@media screen and (min-width:768px) and (max-width: 1023px) {
+    main {
+    margin: 0 auto;
+}
+}
+
+
+
+
+
+
+
+
+/*Desktop*/
+@media screen and (min-width: 1024px) and (max-width:3200px) {
+    main {
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    border-bottom: 0.15rem solid black;
+    padding: 1rem;
+}
+
+header h1 {
+    margin-bottom: 3rem;
+    margin-top: 1.5rem;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    transition: 0.4s;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    margin-bottom: rem;
+}
+
+
+
+}
