@@ -11,6 +11,10 @@ nav a:hover, .font:hover {
     background-color: burlywood;
 }
 
+footer {
+    padding-top: 20rem;
+}
+
 
 
 /*mobile phone (needs hamburger menu)*/
@@ -40,8 +44,9 @@ nav a:hover, .font:hover {
 
 /*Desktop*/
 @media screen and (min-width: 1024px) and (max-width:3200px) {
-    main {
+    main, footer {
     margin: 0 auto;
+    width: 90%;
 }
 
 header {
@@ -70,9 +75,25 @@ nav a {
 nav ul {
     display: flex;
     justify-content: center;
-    margin-bottom: rem;
 }
 
+
+.leftalign {
+    float: left;
+    margin-right: 1.5rem;
+}
+
+.rightalign {
+    float: right;
+}
+
+
+address {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    clear: both;
+
+}
 
 
 }
