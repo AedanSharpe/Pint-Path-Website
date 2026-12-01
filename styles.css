@@ -11,6 +11,10 @@ nav a:hover, .font:hover {
     background-color: burlywood;
 }
 
+img {
+    border-radius: 0.5rem;
+}
+
 footer {
     padding-top: 5rem;
 }
