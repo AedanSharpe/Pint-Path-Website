@@ -32,17 +32,2739 @@
 
     <main>
 
+        <section>
+            <img src="pintpathmap.png" alt="Map"  width="1600" height="1000" id="pintpathmap">
+        </section>
+
+        
+
     <section>
-        <h2>Interactable Map</h2>
+        <div id="bus-routes">
+        <h2>Bus Times and Routes</h2>
 
-    </section>
+        <p>All Calgary train routes run from 4am to 1:30 am everyday, bus routes run from 5 am to 2 am every day as well.<p>
+        </div>
+
+<div class="brewery-jump-bar">
+    <label for="brewery-select">Jump to brewery:</label>
+    <select id="brewery-select" onchange="if (this.value) location.hash = this.value;">
+        <option value="">Select a starting brewery...</option>
+        <option value="#banded-peak">Banded Peak</option>
+        <option value="#big-rock">Big Rock</option>
+        <option value="#born">Born</option>
+        <option value="#cabin">Cabin</option>
+        <option value="#eighty-eight">Eighty-Eight</option>
+        <option value="#prairie-dog">Prairie Dog</option>
+        <option value="#railyard">Railyard</option>
+        <option value="#south-block">South Block</option>
+        <option value="#the-establishment">The Establishment</option>
+        <option value="#tool-shed">Tool Shed</option>
+        <option value="#trolley-5">Trolley 5</option>
+        <option value="#village">Village</option>
+        <option value="#wild-rose">Wild Rose</option>
+    </select>
+</div>
+
+<div class="brewery-grid">
+
+    <article class="brewery-card" id="banded-peak">
+        <div class="brewery-card-inner">
+            <h3>Banded Peak</h3>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ Mission RD SW</li>
+                            <li>Drop off: SB Centre ST S @ Glenmore TR S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Born</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Cabin</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Eighty-Eight</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: SB 39 Avenue CTrain Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: WB 4 Av SE @ 1 St SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: WB 4 Av SE @ 1 St SE</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 25 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to The Establishment</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB 1 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 7</strong>
+                        <ul>
+                            <li>Pick up: SB 1 St @ 6 Av SW</li>
+                            <li>Drop off: WB 17 Av SW @ 6 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ Mission RD SW</li>
+                            <li>Drop off: SB 11 St SE @ 46 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Banded Peak to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus MY</strong>
+                        <ul>
+                            <li>Pick up: WB 6 Av SW @ 5 St SW</li>
+                            <li>Drop off: Mount Royal University Station (SB)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="visit-list">
+            <a href="featured.html#banded-peak">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="big-rock">
+        <div class="brewery-card-inner">
+            <h3>Big Rock</h3>
+
+            <section class="transit-route">
+                <h4>Big Rock to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Train 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148 (Chinook Station)</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 10 (City Hall)</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station NB</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Train 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: NB 26 St SE @ 85 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 26 St SE @ 85 Av SE</li>
+                            <li>Drop off: NB 11 St SE @ 26 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: EB 61 Av SW @ 3 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 23</strong>
+                        <ul>
+                            <li>Pick up: NB 52 St SE @ 76 Av SE</li>
+                            <li>Drop off: Saddletowne Terminal Stop A</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Terminal Stop J</li>
+                            <li>Drop off: SB 19 St NE @ 100 Av NE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Train 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: WB 4 Street SW Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: SB 5 St SW @ 7 Ave SW</li>
+                            <li>Drop off: EB 25 Av SW @ 4 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Train 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 23</strong>
+                        <ul>
+                            <li>Pick up: NB 52 St SE @ 76 Av SE</li>
+                            <li>Drop off: NB 52 ST NE @ Memorial DR</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 67</strong>
+                        <ul>
+                            <li>Pick up: WB Memorial DR @ 52 ST NE</li>
+                            <li>Drop off: NB 36 ST NE @ S. of 5 AV NE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Train 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: WB 4 Street SW Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station EB</li>
+                            <li>Drop off: SB 11 St SE @ 58 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Big Rock to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: WB 76 Av SE @ 56 St SE</li>
+                            <li>Drop off: Chinook LRT Station WB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station SB</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#big-rock">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="born">
+        <div class="brewery-card-inner">
+            <h3>Born</h3>
+
+            <section class="transit-route">
+                <h4>Born to Banded Peak</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ Mission RD SW</li>
+                            <li>Drop off: SB Centre ST S @ Glenmore TR S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Cabin</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 12 AV SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 24</strong>
+                        <ul>
+                            <li>Pick up: EB 12 AV SE @ Macleod TR</li>
+                            <li>Drop off: EB 26 AV SE @ Portland ST</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: SB 39 Avenue CTrain Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: WB 4 Av SE @ 1 St SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: WB 4 Av SE @ 1 St SE</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 25 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to The Establishment</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: SB 39 Avenue CTrain Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: NB Centre ST S @ 61 AV S</li>
+                            <li>Drop off: SB 11 St SE @ 58 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Born to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ Mission RD SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station SB</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#born">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="cabin">
+        <div class="brewery-card-inner">
+            <h3>Cabin</h3>
+
+            <section class="transit-route">
+                <h4>Cabin to Banded Peak</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ Mission RD SW</li>
+                            <li>Drop off: SB Centre ST S @ Glenmore TR S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Born</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Eighty-Eight</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ Mission RD SW</li>
+                            <li>Drop off: SB Centre ST S @ 61 AV S</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: Saddletowne Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Terminal Stop J</li>
+                            <li>Drop off: SB 19 St NE @ 100 Av NE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 25 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to The Establishment</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: SB 39 Avenue CTrain Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: NB Centre ST S @ 61 AV S</li>
+                            <li>Drop off: SB 11 St SE @ 58 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Cabin to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 36 AV SE</li>
+                            <li>Drop off: SB 1 St SW @ 4 Av SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus MY</strong>
+                        <ul>
+                            <li>Pick up: EB 5 Av SW @ 1 St SW</li>
+                            <li>Drop off: Mount Royal University Station (SB)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#cabin">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="eighty-eight">
+        <div class="brewery-card-inner">
+            <h3>Eighty-Eight</h3>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Banded Peak</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: EB 26 Av SE @ 11 St SE</li>
+                            <li>Drop off: SB 24 St SE @ 85 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: NB 24 St SE @ 86 Av SE</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Born</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Cabin</h4>
+                <ul>
+                    <li>Walking Distance</li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 11 St SE @ 26 Av SE</li>
+                            <li>Drop off: NB 3 St @ 7 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 11 St SE @ 26 Av SE</li>
+                            <li>Drop off: NB 3 St @ 7 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 7 AVE SE</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: WB 23 Av SE @ 8 St SE</li>
+                            <li>Drop off: NB 4 ST SW @ 25 AV SW fs</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 11 St SE @ 26 Av SE</li>
+                            <li>Drop off: NB 3 St @ 7 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 11 St SE @ 26 Av SE</li>
+                            <li>Drop off: NB 3 St @ 7 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: WB 23 Av SE @ 8 St SE</li>
+                            <li>Drop off: NB 4 St SW @ 17 Av SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: EB 26 Av SE @ 11 St SE</li>
+                            <li>Drop off: SB Ogden RD @ Highfield BV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Eighty-Eight to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 11 St SE @ 26 Av SE</li>
+                            <li>Drop off: WB 6 Av SW @ 2 St SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus MY</strong>
+                        <ul>
+                            <li>Pick up: WB 6 Av SW @ 2 St SW</li>
+                            <li>Drop off: Mount Royal University Station (SB)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#eighty-eight">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="prairie-dog">
+        <div class="brewery-card-inner">
+            <h3>Prairie Dog</h3>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: WB 61 AV S @ Centre ST S</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: WB 61 AV S @ Centre ST S</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: NB 24 St SE @ 86 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB 26 St SE @ 85 Av SE</li>
+                            <li>Drop off: NB 11 St SE @ 26 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: WB 61 AV S @ Centre ST S</li>
+                            <li>Drop off: WB 4 Av SE @ 1 St SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: WB 4 Av SE @ 1 St SE</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: WB 61 AV S @ Centre ST S</li>
+                            <li>Drop off: NB Macleod TR @ 25 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: NB Centre ST S @ 58 AV S</li>
+                            <li>Drop off: SB 11 St SE @ 58 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Prairie Dog to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB 58 Av SW @ 2 St SW</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#prairie-dog">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="railyard">
+        <div class="brewery-card-inner">
+            <h3>Railyard</h3>
+
+            <section class="transit-route">
+                <h4>Railyard to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: EB 9 AV S @ Centre ST S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: EB 9 AV S @ Centre ST S</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: WB 100 Av NE @ 19 St NE</li>
+                            <li>Drop off: Saddletowne Terminal Stop J</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 23</strong>
+                        <ul>
+                            <li>Pick up: SB Saddletowne CI @ Martindale DR NE</li>
+                            <li>Drop off: SB 52 St SE @ 76 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: SB Centre St S @ 4 Ave SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB Centre Street Station (Free Fare Zone)</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: WB 4 Av SW @ 2 St SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB 1 St SW @ 4 Av SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: SB 5 St SW @ 7 Av SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: SB 5 St SW @ 7 Av SW</li>
+                            <li>Drop off: EB 26 Av SE @ 11 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: EB 9 AV S @ Centre ST S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: EB 9 AV S @ Centre ST S</li>
+                            <li>Drop off: SB Centre ST S @ 61 AV S</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: WB 100 Av NE @ 19 St NE</li>
+                            <li>Drop off: Saddletowne Terminal Stop J</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Station</li>
+                            <li>Drop off: WB 1 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: 1st Street SW</li>
+                            <li>Drop off: SB 4 St SW @ 23 Av SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: SB Centre St S @ 4 Ave SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB Centre Street Station (Free Fare Zone)</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: WB 100 Av NE @ 19 St NE</li>
+                            <li>Drop off: Saddletowne Terminal Stop J</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Station</li>
+                            <li>Drop off: Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: WB 100 Av NE @ 19 St NE</li>
+                            <li>Drop off: Saddletowne Terminal Stop J</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Station</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: WB 100 Av NE @ 19 St NE</li>
+                            <li>Drop off: Saddletowne Terminal Stop J</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Station</li>
+                            <li>Drop off: WB 1 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: 1st Street SW</li>
+                            <li>Drop off: SB 11 St SE @ 46 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Railyard to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: YYC Airport Domestic Terminal</li>
+                            <li>Drop off: SB 5 St SW @ 5 Av SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus MY</strong>
+                        <ul>
+                            <li>Pick up: WB 6 Av SW @ 5 St SW</li>
+                            <li>Drop off: Mount Royal University Station (SB)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#railyard">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="south-block">
+        <div class="brewery-card-inner">
+            <h3>South Block</h3>
+
+            <section class="transit-route">
+                <h4>South Block to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ 25 AV SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ 25 AV SW</li>
+                            <li>Drop off: SB Centre ST S @ Glenmore TR S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 23 Av SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 23 Av SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: EB 25 Av SW @ 4 St SW</li>
+                            <li>Drop off: WB 21 AV @ Spiller RD SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Erlton Stampede</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: NB 4 ST SW @ 25 AV SW fs</li>
+                            <li>Drop off: NB Centre ST S @ 4 AV S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: NB Centre ST S @ 4 AV S</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Erlton Stampede</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Erlton Stampede</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: NB 4 ST SW @ 25 AV SW fs</li>
+                            <li>Drop off: NB 4 St SW @ 17 Av SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 23 Av SW</li>
+                            <li>Drop off: SB 11 St SE @ 46 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>South Block to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 13</strong>
+                        <ul>
+                            <li>Pick up: SB 8 St SW @ 19 Av SW</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#south-block">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="the-establishment">
+        <div class="brewery-card-inner">
+            <h3>The Establishment</h3>
+
+            <section class="transit-route">
+                <h4>The Establishment to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 42 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: SB Macleod TR @ 42 AV SW</li>
+                            <li>Drop off: SB Centre ST S @ Glenmore TR S</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: SB Centre ST S @ Glenmore TR S</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 42 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 42 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: SB 5 St SW @ 7 Av SW</li>
+                            <li>Drop off: EB 26 Av SE @ 11 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: SB 39 Avenue CTrain Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 42 AV SE</li>
+                            <li>Drop off: WB 4 Av SE @ 1 St SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: WB 4 Av SE @ 1 St SE</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 42 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 25 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 42 AV SE</li>
+                            <li>Drop off: NB Macleod TR @ 12 AV SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 7</strong>
+                        <ul>
+                            <li>Pick up: SB 1 ST SW @ 13 AV SW ns</li>
+                            <li>Drop off: WB 17 Av SW @ 6 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: SB 39 Avenue CTrain Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: NB Centre ST S @ 61 AV S</li>
+                            <li>Drop off: SB 11 St SE @ 58 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>The Establishment to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: 39 Avenue</li>
+                            <li>Drop off: WB 1 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 13</strong>
+                        <ul>
+                            <li>Pick up: SB 1 St SW @ 8 Av SW</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#establishment">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="tool-shed">
+        <div class="brewery-card-inner">
+            <h3>Tool Shed</h3>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 67</strong>
+                        <ul>
+                            <li>Pick up: SB Marlborough WY @ N.of Maryvale DR NE</li>
+                            <li>Drop off: EB Memorial DR @ Forest RD SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 23</strong>
+                        <ul>
+                            <li>Pick up: SB 52 ST E @ Memorial DR</li>
+                            <li>Drop off: SB 52 St SE @ 72 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: SB 36 St NE @ 5 Av NE</li>
+                            <li>Drop off: SB 36 St SE @ 17 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 1</strong>
+                        <ul>
+                            <li>Pick up: 36th Street SE Station</li>
+                            <li>Drop off: WB 9 Av SE @ 14 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: WB City Hall/Bow Valley College (Free Fare Zone)</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: NB Marlborough Station</li>
+                            <li>Drop off: Saddletowne Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 119</strong>
+                        <ul>
+                            <li>Pick up: Saddletowne Terminal Stop J</li>
+                            <li>Drop off: SB 19 St NE @ 100 Av NE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB 4 Street SW Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: SB 5 St SW @ 7 Ave SW</li>
+                            <li>Drop off: EB 25 Av SW @ 4 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: EB City Hall/Bow Valley College</li>
+                            <li>Drop off: SB 39 Avenue CTrain Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB 4 Street SW Station (Free Fare Zone)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: WB City Hall/Bow Valley College</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: EB 9 AV @ Macleod TR SE</li>
+                            <li>Drop off: SB Ogden RD @ Highfield BV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Tool Shed to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202 (blueline)</strong>
+                        <ul>
+                            <li>Pick up: Marlborough Station</li>
+                            <li>Drop off: Westbrook Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: Westbrook LRT Station</li>
+                            <li>Drop off: WB Richard RD @ Richardson WY SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="trolley-5">
+        <div class="brewery-card-inner">
+            <h3>Trolley 5</h3>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Victoria Park / Stampede Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station WB</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: SB Macleod TR @ Mission RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: WB 21 AV @ Spiller RD SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Victoria Park / Stampede Station</li>
+                            <li>Drop off: Chinook Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 3</strong>
+                        <ul>
+                            <li>Pick up: NB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: 28th Avenue N Station (NB)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: 28th Avenue N Station (NB)</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 17</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: EB 25 Av SW @ 4 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: EB 39 AV SE @ Burnsland RD</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: 8th Street SW</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: SB 4 St SW @ 17 Av SW</li>
+                            <li>Drop off: SB 11 St SE @ 46 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Trolley 5 to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 13</strong>
+                        <ul>
+                            <li>Pick up: SB 8 St SW @ 17 Av SW</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#trolley-5">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="village">
+        <div class="brewery-card-inner">
+            <h3>Village</h3>
+
+            <section class="transit-route">
+                <h4>Village to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: WB Mission Rd @ Macleod TR SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: WB 58 Av SE @ 11 St SE</li>
+                            <li>Drop off: Chinook LRT Station EB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station WB</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: WB Mission Rd @ Macleod TR SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: WB Mission Rd @ Macleod TR SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB Ogden RD @ 38 AV SE</li>
+                            <li>Drop off: NB 11 St SE @ 26 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: WB 58 Av SE @ 11 St SE</li>
+                            <li>Drop off: SB Centre ST S @ 58 AV S</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: NB Ogden RD @ 38 AV SE</li>
+                            <li>Drop off: NB 3 St @ 7 Av SE</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: NB Macleod TR @ 7 AVE SE</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: NB 4 ST SW @ 25 AV SW fs</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: WB 42 AV SE @ E. of 1 ST SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: NB 4 St SW @ 7 Av SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: EB 3 Street SW Station (Free Fare Zone)</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 15</strong>
+                        <ul>
+                            <li>Pick up: WB 46 Av SE @ 12 St SE</li>
+                            <li>Drop off: NB 4 St SW @ 17 Av SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Village to Wild Rose</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: WB 58 Av SE @ 11 St SE</li>
+                            <li>Drop off: Chinook LRT Station EB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station SB</li>
+                            <li>Drop off: WB Richardson WY @ Richard RD SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#village">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+    <article class="brewery-card" id="wild-rose">
+        <div class="brewery-card-inner">
+            <h3>Wild Rose</h3>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Banded Peak</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 10</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station NB</li>
+                            <li>Drop off: NB Macleod TR @ 36 AV SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Big Rock</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 148</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station WB</li>
+                            <li>Drop off: WB 76 Av SE @ 56 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Born</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Cabin</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Eighty-Eight</h4>
+                <ul>
+                    <li>
+                        <strong>Bus MY</strong>
+                        <ul>
+                            <li>Pick up: Mount Royal University Station</li>
+                            <li>Drop off: WB 6 Av SW @ 2 St SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 302</strong>
+                        <ul>
+                            <li>Pick up: WB 6 Av SW @ 2 St SW</li>
+                            <li>Drop off: EB 26 Av SE @ 11 St SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Prairie Dog</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: EB 58 Av SW @ 3 St SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Railyard</h4>
+                <ul>
+                    <li>
+                        <strong>Bus MY</strong>
+                        <ul>
+                            <li>Pick up: Mount Royal University Station (NB)</li>
+                            <li>Drop off: EB 5 Av SW @ 1 St SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 500</strong>
+                        <ul>
+                            <li>Pick up: NB Centre ST S @ 4 AV S</li>
+                            <li>Drop off: YYC Airport Domestic Terminal</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to South Block</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: NB Elbow DR @ Mayfair RD SW</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 3</strong>
+                        <ul>
+                            <li>Pick up: NB Elbow DR @ Mayfair RD SW</li>
+                            <li>Drop off: NB 4 ST SW @ 25 AV SW fs</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to The Establishment</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 201</strong>
+                        <ul>
+                            <li>Pick up: Chinook Station</li>
+                            <li>Drop off: 39 Avenue</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Tool Shed</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richardson WY @ Richard RD SW</li>
+                            <li>Drop off: Westbrook LRT Station</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 202</strong>
+                        <ul>
+                            <li>Pick up: Westbrook Station</li>
+                            <li>Drop off: NB Marlborough Station</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Trolley 5</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 13</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: NB 8 St SW @ 19 Av SW</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="transit-route">
+                <h4>Wild Rose to Village</h4>
+                <ul>
+                    <li>
+                        <strong>Bus 9</strong>
+                        <ul>
+                            <li>Pick up: WB Richard RD @ Richardson WY SW</li>
+                            <li>Drop off: Chinook LRT Station SB</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Bus 43</strong>
+                        <ul>
+                            <li>Pick up: Chinook LRT Station SB</li>
+                            <li>Drop off: SB 11 St SE @ 58 Av SE</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+            <div class="visit-list">
+            <a href="featured.html#wild-rose">View Brewery</a>
+            <a href="recommended.html#">View Recommended Beer</a>
+            </div>
+        </div>
+    </article>
+
+</div>
 
 
-
-    <section>
-        <h2>Route Times and Further Access</h2>
-
-    </section>
+ </section>
 
 
 </main>
