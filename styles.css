@@ -20,8 +20,16 @@ img {
 }
 
 footer {
+    clear: both;
     padding-top: 5rem;
+    padding-bottom: 3rem;
     text-align: center;
+}
+
+address {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-right: 0;
 }
 
 
@@ -214,15 +222,12 @@ nav ul {
 
 
 address {
-    clear: both;
-    padding-top: 1rem;
-    padding-bottom: 3rem;
-    padding-right: 11rem;
+        padding-right: 0;
+    }
 
-}
-
-footer {
-    clear: both;
-}
+main,footer {
+        margin: 0 auto;
+        width: 90%;
+    }
 
 }
