@@ -6,6 +6,20 @@
     padding: 0;
 }
 
+header {
+    text-align: center;
+    border-bottom: 0.15rem solid black;
+    padding: 1rem;
+    margin: 0 auto;
+    width: 90%;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+}
+
 body{
 font-family: "Gelasio", 'Times New Roman', Times, serif;
 }
@@ -31,12 +45,17 @@ address {
     padding-right: 0;
 }
 
-
-#pintpathmap{
+#pintpathmap {
     width: 85%;
     height: auto;
     display: block;
     margin: 0 auto;
+}
+
+.routes img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
 }
 
 #bus-routes{
@@ -219,7 +238,6 @@ nav ul {
     float: right;
 }
 
-
 address {
         padding-right: 0;
     }
@@ -228,5 +246,10 @@ main,footer {
         margin: 0 auto;
         width: 90%;
     }
+
+.routes, header, main, footer{
+        margin: 0 auto;
+        width: 90%;
+}
 
 }
