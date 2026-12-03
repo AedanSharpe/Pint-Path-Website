@@ -252,4 +252,16 @@ main,footer {
         width: 90%;
 }
 
+#video-container {
+    width: 100%;
+    height: 35rem; 
 }
+
+.stretched-video {
+    width: 100%;
+    height: 59%;
+    object-fit: cover;
+}
+
+}
+
