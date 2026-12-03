@@ -163,13 +163,6 @@ footer {
     }
 }
 
-
-
-
-
-
-
-
 /*Desktop*/
 @media screen and (min-width: 1024px) and (max-width:3200px) {
     main, footer {
@@ -231,6 +224,5 @@ address {
 footer {
     clear: both;
 }
-
 
 }
