@@ -247,9 +247,14 @@ main,footer {
         width: 90%;
     }
 
+<<<<<<< Updated upstream
 .routes, header, main, footer{
         margin: 0 auto;
         width: 90%;
 }
 
 }
+=======
+}
+
+>>>>>>> Stashed changes
