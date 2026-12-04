@@ -57,6 +57,10 @@ main > section > section[id] {
     border-bottom: 1px solid #e0e0e0;
 }
 
+ul {
+    list-style-type: none;
+}
+
 .brewery-row {
     display: flex;
     flex-direction: column;
