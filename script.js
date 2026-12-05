@@ -26,33 +26,3 @@ showModal.addEventListener("click", function() {
 closeModal.addEventListener("click", function() {
     modal.close();
 })
-
-
-
-
-/*const toggleButton = document.querySelector("#toggle");
-const Menu = document.querySelector("#menu");
-
-if (toggleButton && mainMenu) {
-    toggleButton.addEventListener("click", function () {
-        const isOpen = mainMenu.classList.toggle("active");
-        toggleButton.classList.toggle("menuactive", isOpen);
-        toggleButton.setAttribute("aria-expanded", String(isOpen));
-    });
-}
-
-const modal = document.querySelector("#modal");
-const showModal = document.querySelector("#show-modal");
-const closeModal = document.querySelector("#close-modal");
-
-if (modal && showModal && closeModal) {
-    showModal.addEventListener("click", function () {
-        modal.showModal();
-    });
-
-    closeModal.addEventListener("click", function () {
-        modal.close();
-    });
-}
-
-*/
