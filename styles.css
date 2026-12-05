@@ -334,7 +334,6 @@ button#toggle {
     display: none;
 }
 
-@media screen and (max-width: 650px){
 
     button#toggle {
         display: block;
@@ -342,11 +341,10 @@ button#toggle {
         color: red;
         font-size: 200%;
         cursor: pointer;
-
 }
 
     
-    nav {
+nav {
     position: absolute;
     top: 100%;
     left: 0;
@@ -379,8 +377,6 @@ nav ul {
 }
 
 
-}
-
 /* Tablet iPad (needs hamburger menu) */
 @media screen and (min-width: 768px) and (max-width: 1023px) {
     main {
@@ -396,7 +392,48 @@ nav ul {
         flex: 0 0 calc((100% - 1.5rem) / 2);
         width: calc((100% - 1.5rem) / 2);
     }
+
+    button#toggle {
+        display: block;
+        background: none;
+        color: red;
+        font-size: 200%;
+        cursor: pointer;
 }
+
+    
+nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background-color: cyan;
+    flex-direction:column;
+    display: none;
+}
+
+nav.active {
+    display: block;
+}
+
+nav ul {
+    padding-left: 0;
+}
+
+    nav ul li {
+    display: block;
+    text-align: center;
+    margin-right: 0;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 1rem;
+    }
+
+}
+
 
 /* Desktop */
 @media screen and (min-width: 1024px) {
@@ -472,6 +509,10 @@ nav ul {
 
     main > section h2 {
         font-size: 2rem;
+    }
+
+    button#toggle {
+        display: none;
     }
 
 }
