@@ -163,19 +163,31 @@ ul {
 
 .brewery-jump-bar {
     position: sticky;
-    top: 60px; 
+    top: 60px;
     padding: 0.75rem 1rem;
     margin-bottom: 1.5rem;
-    background: #ffffff;
-    border-bottom: 1px solid #e0e0e0;
+    background-color: #f8fbff;
+    color: #000000;
+    border: 0.15rem solid rgb(204, 120, 0);
+    border-radius: 8px;
     text-align: center;
 }
 
-.brewery-card {
-    scroll-margin-top: 125px;
-    display: flex;
-    flex-direction: column;
+.brewery-card-inner {
+    flex: 1;
     height: 100%;
+    box-sizing: border-box;
+    background-color: #f8fbff;
+    color: #000000;
+    border: 0.15rem solid rgb(204, 120, 0);
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.transit-route {
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(204, 120, 0, 0.35);
 }
 
 .brewery-grid {
@@ -313,6 +325,28 @@ ul {
 .printables-page button:active,
 .download-btn:active {
     transform: translateY(1px);
+}
+
+main a {
+    color: black;
+    text-decoration: none;
+}
+
+main a:hover,
+main a:focus-visible {
+    text-decoration: underline;
+}
+
+main a,
+main a:visited,
+main a:active {
+    color: #000000;
+    text-decoration: none;
+}
+
+main a:hover,
+main a:focus-visible {
+    background-color: rgb(252, 208, 0);
 }
 
 /* Mobile phone (needs hamburger menu) */
@@ -671,4 +705,73 @@ nav ul {
         display: none;
     }
 
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: rgb(6, 36, 74);
+        color: #f4f7fb;
+    }
+
+    header {
+        border-bottom-color: rgb(252, 208, 0);
+    }
+
+    main a,
+    main a:visited,
+    main a:active,
+    footer a,
+    footer a:visited,
+    footer a:active,
+    .visit-list a,
+    .visit-list a:visited,
+    .visit-list a:active {
+        color: rgb(252, 208, 0);
+        text-decoration: none;
+    }
+
+    main a:hover,
+    main a:focus-visible,
+    footer a:hover,
+    footer a:focus-visible,
+    .visit-list a:hover,
+    .visit-list a:focus-visible {
+        color: #000000;
+        background-color: rgb(252, 208, 0);
+    }
+
+    .brewery-jump-bar,
+    .brewery-card-inner {
+        background-color: rgb(13, 52, 102);
+        color: #f4f7fb;
+        border-color: rgb(204, 120, 0);
+    }
+
+    .transit-route {
+        border-bottom-color: rgba(252, 208, 0, 0.25);
+    }
+
+    .faqdetail {
+        background-color: rgb(13, 52, 102);
+        border-color: rgb(204, 120, 0);
+    }
+
+    .faqdetail summary {
+        background-color: rgb(204, 120, 0);
+        color: #000000;
+    }
+
+    @media screen and (min-width: 1024px) {
+        nav a,
+        nav a:visited,
+        nav a:active {
+            color: rgb(252, 208, 0);
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            color: #000000;
+            background-color: rgb(252, 208, 0);
+        }
+    }
 }
