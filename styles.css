@@ -38,6 +38,19 @@ img {
     border-radius: 0.5rem;
 }
 
+img[src^="picturesbreweryoutside/"] {
+    border: 0.15rem solid rgb(204, 120, 0);
+}
+
+img[src^="PintPathRecBeer"] {
+    border: 0.15rem solid rgb(204, 120, 0);
+}
+
+img[src^="pintpathmap.png"] {
+    border: 0.15rem solid rgb(204, 120, 0);
+}
+
+
 footer {
     clear: both;
     padding-top: 5rem;
@@ -64,6 +77,7 @@ address {
     height: auto;
     max-height: 35rem;
     object-fit: cover;
+    border: 0.15rem solid rgb(204, 120, 0);
 }
 
 
